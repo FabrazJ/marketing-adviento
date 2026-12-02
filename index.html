@@ -21,6 +21,7 @@
     .drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;min-height:220px;padding:25px 20px;background:#f0f9fe;border:1.5px dashed #86bddc;border-radius:10px;text-align:center;cursor:default}.drop:hover,.drop.drag{background:#e6f5fd;border-color:#248fc3}.drop strong{display:block;margin:0;color:#173e5e;font-size:15px}.drop small{color:#64829a}.icon{display:grid;place-items:center;width:50px;height:50px;border-radius:15px;background:#d9effa;color:#147cab;font-size:30px;line-height:1}.file-button{display:inline-flex;align-items:center;justify-content:center;margin:8px 0 0;padding:11px 20px;border:0;border-radius:7px;background:#176fa3;color:white;font-size:12px;font-weight:700;cursor:pointer}.file-button:hover{background:#0d557f}.file-button:focus-visible{outline:3px solid #58b9e5;outline-offset:3px}.hint{color:#71889a}.count{background:#e4f4fc;color:#17698f}.list{border-color:#e1edf4;border-radius:8px}.person{border-color:#edf4f8}.person span{color:#94b0c1}
     .draw-card{background:#0e5381;background-image:radial-gradient(circle at 50% 40%,#2385b5 0,transparent 65%);border-color:#0e5381;color:white}.draw-card .step h2{color:white}.draw-card .number{background:#ffffff1c;border-color:#a1d9ef;color:white}.draw-card:before,.star{color:#c2edff}.stage-label{color:#bceaff}.stage p,.privacy{color:#d1ecf8}.draw{background:#aee6fa;color:#0c4061;border-radius:8px}.draw:hover:not(:disabled){background:#d4f2ff}.draw-card:after{border-radius:8px}.winner.reveal{animation:reveal .7s cubic-bezier(.2,1.5,.4,1)}.calendar{animation:float 5s ease-in-out infinite}@keyframes float{0%,100%{transform:rotate(2deg) translateY(0)}50%{transform:rotate(2deg) translateY(-8px)}}footer span{color:#1686b7}
     @media(prefers-reduced-motion:reduce){.calendar{animation:none}}
+  .tag{color:#d1eaf8}.status{color:#17698f}.status.error{color:#b34242}.empty{color:#718a9d}footer{color:#718a9d}
   </style>
 </head>
 <body>
@@ -94,7 +95,7 @@
     return buffer[0] % max;
   }
   function celebrate() {
-    for (let i = 0; i < 40; i++) { const piece = document.createElement('i'); piece.className = 'confetti'; piece.style.left = Math.random() * 100 + '%'; piece.style.background = ['#e6c98c','#fff','#a7c5a8'][i % 3]; piece.style.animationDelay = Math.random() * .6 + 's'; card.append(piece); piece.addEventListener('animationend', () => piece.remove(), {once:true}); }
+    for (let i = 0; i < 40; i++) { const piece = document.createElement('i'); piece.className = 'confetti'; piece.style.left = Math.random() * 100 + '%'; piece.style.background = ['#75d5ff','#fff','#288cc1'][i % 3]; piece.style.animationDelay = Math.random() * .6 + 's'; card.append(piece); piece.addEventListener('animationend', () => piece.remove(), {once:true}); }
   }
   document.getElementById('choose-file').addEventListener('click', () => file.click());
   file.addEventListener('change', () => load(file.files[0]));
